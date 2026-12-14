@@ -1,0 +1,21 @@
+# Dry Bean Variety Prediction - Python dependencies
+# Install with:  pip install -r requirements.txt
+# These are the exact versions the project was trained and tested with (Python 3.12).
+# Core data and machine learning
+pandas==3.0.6
+numpy==2.5.4
+scikit-learn==1.9.1        # must stay below 1.11 (SVC probability parameter is removed in 1.11)
+joblib==1.6.0
+openpyxl==3.1.5            # needed by pandas to read the .xlsx dataset
+
+# Charts
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Web application
+streamlit==1.68.0
+
+# Jupyter notebook (to open and run notebooks/model_training.ipynb in VS Code or Jupyter)
+ipykernel==7.4.0
+nbformat==5.11.1
+nbclient==0.11.0
