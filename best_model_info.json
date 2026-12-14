@@ -1,0 +1,30 @@
+{
+  "best_model": "SVM",
+  "selection_rule": "highest 5-fold CV macro F1 on training data (accuracy as tie-breaker)",
+  "best_params": {
+    "clf__C": 10,
+    "clf__gamma": "scale"
+  },
+  "cv_macro_f1_train": 0.9438,
+  "test_accuracy": 0.9236,
+  "test_precision_macro": 0.9356,
+  "test_recall_macro": 0.934,
+  "test_f1_macro": 0.9347,
+  "test_f1_weighted": 0.9236,
+  "classes": [
+    "BARBUNYA",
+    "BOMBAY",
+    "CALI",
+    "DERMASON",
+    "HOROZ",
+    "SEKER",
+    "SIRA"
+  ],
+  "n_features": 16,
+  "n_rows_used": 13543,
+  "n_train": 10834,
+  "n_test": 2709,
+  "sample_size_setting": null,
+  "random_state": 42,
+  "sklearn_version": "1.9.1"
+}
